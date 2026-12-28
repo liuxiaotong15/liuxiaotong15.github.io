@@ -137,6 +137,11 @@ ninja.data = [{
           description: "2026年11月14日 北京·海淀",
           section: "Projects",handler: () => {
               window.location.href = "/projects/18_project/";
+            },},{id: "projects-课题组圣诞节滑雪活动",
+          title: '课题组圣诞节滑雪活动',
+          description: "2026年12月25日",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/19_project/";
             },},{id: "projects-国家科学评论-邀请报告",
           title: '《国家科学评论》邀请报告',
           description: "2025年4月19-20日 湖北 武汉",
