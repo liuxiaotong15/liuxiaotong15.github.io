@@ -139,7 +139,7 @@ ninja.data = [{
               window.location.href = "/projects/18_project/";
             },},{id: "projects-课题组圣诞节滑雪活动",
           title: '课题组圣诞节滑雪活动',
-          description: "2026年12月25日",
+          description: "2026年12月25日 北京·怀北滑雪场",
           section: "Projects",handler: () => {
               window.location.href = "/projects/19_project/";
             },},{id: "projects-国家科学评论-邀请报告",
