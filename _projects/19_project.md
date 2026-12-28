@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 课题组圣诞节滑雪活动
-description: 2026年12月25日
+description: 2026年12月25日 北京·怀北滑雪场
 event_date: 2026-12-25
 img: assets/img/20261225-skiing/thumbs/1.jpg
 importance: 1
@@ -14,7 +14,7 @@ images:
   venobox: true
 ---
 
-2026年12月25日，课题组成员一同参加滑雪活动。
+2026年12月25日，课题组成员在怀北滑雪场一同参加滑雪活动。
 
 ## 滑雪活动照片（点击图片放大）
 
