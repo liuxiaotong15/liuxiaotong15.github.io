@@ -147,6 +147,11 @@ ninja.data = [{
           description: "2025年4月19-20日 湖北 武汉",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
+            },},{id: "projects-课题组跨年聚餐",
+          title: '课题组跨年聚餐',
+          description: "2026年12月31日 北京·大鸭梨中关村店",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/20_project/";
             },},{id: "projects-团建-马潮渔场-垂钓",
           title: '团建 马潮渔场 垂钓',
           description: "2025年4月22日 昌平",
